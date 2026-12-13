@@ -28,12 +28,12 @@ PROFILE = {
     "handle": "gui",
     "host": "github",
     "display": "httpSnooow",
-    "subline": "UEG · Backend & Sec",
-    "role": "Backend Engineer · Security-Minded Builder",
-    "stack": "Kotlin · TypeScript · C++ · Java · Python",
-    "security": "Offensive Sec (HTB / THM) · SOC · Forensics",
-    "certs": "Google Cyber · Neo4j · EF SET C1",
-    "status": "Open to Backend & Security",
+    "subline": "UEG · Architecture & FDE",
+    "role": "Software Engineer · Architecture & System Design",
+    "stack": "Kotlin · TypeScript · Java · C++ · Python",
+    "focus": "System Design · Hexagonal / DDD · FDE · Sec-by-Design",
+    "certs": "Neo4j · Google Cyber · EF SET C1",
+    "status": "Open to SWE · Backend · FDE",
 }
 
 # Non-code / config languages excluded from top-languages code bar
@@ -245,24 +245,28 @@ def fetch_via_rest(username: str) -> dict:
     non_forks = [r for r in repos if not r.get("fork")]
     stars = sum(int(r.get("stargazers_count", 0)) for r in non_forks)
 
-    # Fetch Linguist language bytes for up to 14 recently pushed non-fork repos (safe under 60 req/hr)
-    lang_bytes: dict[str, int] = {}
+    # Fetch Linguist language bytes for up to 14 recently pushed non-fork repos;
+    # keep repo primary-language counts separately as a skew-free rate-limit fallback
+    linguist_bytes: dict[str, int] = {}
+    repo_counts: dict[str, int] = {}
     fetched_linguist = 0
+    rate_limited = False
     for r in non_forks:
         if r.get("name") in {"dotfiles", username}:
             continue
-        if fetched_linguist < 14 and r.get("languages_url"):
+        primary = r.get("language")
+        if primary:
+            repo_counts[primary] = repo_counts.get(primary, 0) + 1
+        if not rate_limited and fetched_linguist < 14 and r.get("languages_url"):
             try:
                 langs = http_json(r["languages_url"])
                 for lname, lbytes in langs.items():
-                    lang_bytes[lname] = lang_bytes.get(lname, 0) + int(lbytes)
+                    linguist_bytes[lname] = linguist_bytes.get(lname, 0) + int(lbytes)
                 fetched_linguist += 1
-                continue
             except urllib.error.HTTPError:
-                pass
-        primary = r.get("language")
-        if primary:
-            lang_bytes[primary] = lang_bytes.get(primary, 0) + max(1, int(r.get("size", 1))) * 100
+                rate_limited = True
+
+    lang_weights = linguist_bytes if (not rate_limited and fetched_linguist >= 5) else repo_counts
 
     commits = 0
     try:
@@ -277,7 +281,7 @@ def fetch_via_rest(username: str) -> dict:
         "stars": stars,
         "followers": int(user.get("followers", 0)),
         "commits": commits,
-        "top_langs": normalize_top_langs(lang_bytes, limit=5),
+        "top_langs": normalize_top_langs(lang_weights, limit=5),
         "source": "rest",
     }
 
@@ -448,8 +452,8 @@ def render_svg(theme_key: str, metrics: dict, now: dt.datetime) -> str:
   <text x="316" y="160" class="mono" font-size="11.5" font-weight="600" fill="{t["key_color"]}">stack</text>
   <text x="384" y="160" class="mono" font-size="11.5" fill="{t["text"]}">{escape(PROFILE["stack"])}</text>
 
-  <text x="316" y="181" class="mono" font-size="11.5" font-weight="600" fill="{t["key_color"]}">sec</text>
-  <text x="384" y="181" class="mono" font-size="11.5" fill="{t["text"]}">{escape(PROFILE["security"])}</text>
+  <text x="316" y="181" class="mono" font-size="11.5" font-weight="600" fill="{t["key_color"]}">focus</text>
+  <text x="384" y="181" class="mono" font-size="11.5" fill="{t["text"]}">{escape(PROFILE["focus"])}</text>
 
   <text x="316" y="202" class="mono" font-size="11.5" font-weight="600" fill="{t["key_color"]}">certs</text>
   <text x="384" y="202" class="mono" font-size="11.5" fill="{t["iris"]}">{escape(PROFILE["certs"])}</text>
@@ -467,9 +471,9 @@ def render_svg(theme_key: str, metrics: dict, now: dt.datetime) -> str:
 
   <!-- Bottom row: Fastfetch palette circles + live role status -->
 {palette_circles}
-  <rect x="588" y="299" width="240" height="23" rx="6" ry="6" fill="{t["status_bg"]}" stroke="{t["border"]}" stroke-opacity="0.34" stroke-width="1"/>
-  <circle cx="602" cy="310.5" r="3.5" fill="{t["status_dot"]}"/>
-  <text x="613" y="314.5" class="mono" font-size="11.5" font-weight="600" fill="{t["status_text"]}">{escape(PROFILE["status"])}</text>
+  <rect x="580" y="299" width="248" height="23" rx="6" ry="6" fill="{t["status_bg"]}" stroke="{t["border"]}" stroke-opacity="0.34" stroke-width="1"/>
+  <circle cx="594" cy="310.5" r="3.5" fill="{t["status_dot"]}"/>
+  <text x="605" y="314.5" class="mono" font-size="11.5" font-weight="600" fill="{t["status_text"]}">{escape(PROFILE["status"])}</text>
 </svg>
 '''
 
