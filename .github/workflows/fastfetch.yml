@@ -1,0 +1,50 @@
+name: Update Living Fastfetch SVG (Archive)
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # Atualiza diariamente às 06:00 UTC
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "archive/living-fastfetch/generate_fastfetch.py"
+      - ".github/workflows/fastfetch.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-living-fastfetch
+  cancel-in-progress: false
+
+jobs:
+  update-fastfetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Dark & Light Fastfetch SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          FASTFETCH_OUT_DIR: archive/living-fastfetch
+        run: python archive/living-fastfetch/generate_fastfetch.py
+
+      - name: Commit updated SVGs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add archive/living-fastfetch/fastfetch-dark.svg archive/living-fastfetch/fastfetch-light.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(archive): refresh living fastfetch telemetry [skip ci]"
+            git push
+          fi

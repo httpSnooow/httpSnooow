@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="340" viewBox="0 0 860 340" role="img" aria-labelledby="ff-title ff-desc">
+  <title id="ff-title">httpSnooow — Living Fastfetch Profile</title>
+  <desc id="ff-desc">Auto-generated Rosé Pine terminal fastfetch card displaying live GitHub metrics for httpSnooow.</desc>
+
+  <defs>
+    <clipPath id="ff-window-clip">
+      <rect x="1" y="1" width="858" height="338" rx="12" ry="12"/>
+    </clipPath>
+    <clipPath id="ff-bar-clip">
+      <rect x="384.0" y="247.0" width="444.0" height="8.0" rx="4" ry="4"/>
+    </clipPath>
+    <radialGradient id="ff-glow-a" cx="86%" cy="16%" r="48%">
+      <stop offset="0%" stop-color="#c4a7e7" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0c0b0f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ff-glow-b" cx="14%" cy="84%" r="42%">
+      <stop offset="0%" stop-color="#9ccfd8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0c0b0f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .cursor {
+      animation: blink 1.15s steps(2, start) infinite;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.14; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <!-- Window canvas & ambient glow -->
+  <g clip-path="url(#ff-window-clip)">
+    <rect x="1" y="1" width="858" height="338" fill="#0c0b0f"/>
+    <rect x="1" y="1" width="858" height="338" fill="url(#ff-glow-a)"/>
+    <rect x="1" y="1" width="858" height="338" fill="url(#ff-glow-b)"/>
+
+    <!-- Titlebar -->
+    <rect x="1" y="1" width="858" height="37" fill="#1a1720" fill-opacity="0.48"/>
+    <line x1="1" y1="38" x2="859" y2="38" stroke="#bea3c7" stroke-opacity="0.15" stroke-width="1"/>
+  </g>
+
+  <!-- Outer border -->
+  <rect x="1" y="1" width="858" height="338" rx="12" ry="12" fill="none" stroke="#bea3c7" stroke-opacity="0.24" stroke-width="1"/>
+
+  <!-- Traffic lights -->
+  <circle cx="22" cy="19.5" r="5.5" fill="#ff5f56"/>
+  <circle cx="41" cy="19.5" r="5.5" fill="#ffbd2e"/>
+  <circle cx="60" cy="19.5" r="5.5" fill="#27c93f"/>
+
+  <!-- Titlebar metadata -->
+  <text x="430" y="23.5" text-anchor="middle" class="mono" font-size="11.5" fill="#908caa">fastfetch --profile httpSnooow</text>
+  <text x="836" y="23.5" text-anchor="end" class="mono" font-size="10.5" fill="#908caa">synced 2026-12-13</text>
+
+  <!-- Compact Starship prompt -->
+  <text x="28" y="64" class="mono" font-size="11.5"><tspan fill="#9ccfd8">┌[</tspan><tspan fill="#f8f2f5" font-weight="600">gui</tspan><tspan fill="#6e6a86">@</tspan><tspan fill="#bea3c7" font-weight="600">httpSnooow</tspan><tspan fill="#9ccfd8">]</tspan><tspan fill="#c4a7e7" font-weight="700"> λ </tspan><tspan fill="#f8f2f5">fastfetch --live</tspan><tspan class="cursor" fill="#bea3c7"> ▋</tspan></text>
+  <line x1="28" y1="78" x2="832" y2="78" stroke="#bea3c7" stroke-opacity="0.15" stroke-width="1"/>
+
+  <!-- Left panel: Bespoke geometric crystal-shield + lambda emblem (httpSnooow) -->
+  <g transform="translate(154, 186)">
+    <!-- Outer hexagon frame -->
+    <polygon points="0,-78 67.5,-39 67.5,39 0,78 -67.5,39 -67.5,-39" fill="#bea3c7" fill-opacity="0.09" stroke="#bea3c7" stroke-opacity="0.55" stroke-width="1.3"/>
+    <!-- Inner rotated crystal -->
+    <polygon points="0,-54 46.8,-27 46.8,27 0,54 -46.8,27 -46.8,-27" fill="none" stroke="#9ccfd8" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="4 3"/>
+    <!-- Radial snow-crystal spokes -->
+    <line x1="0" y1="-78" x2="0" y2="-54" stroke="#9ccfd8" stroke-opacity="0.7" stroke-width="1.2"/>
+    <line x1="0" y1="54" x2="0" y2="78" stroke="#9ccfd8" stroke-opacity="0.7" stroke-width="1.2"/>
+    <line x1="-67.5" y1="-39" x2="-46.8" y2="-27" stroke="#bea3c7" stroke-opacity="0.7" stroke-width="1.2"/>
+    <line x1="46.8" y1="27" x2="67.5" y2="39" stroke="#bea3c7" stroke-opacity="0.7" stroke-width="1.2"/>
+    <line x1="67.5" y1="-39" x2="46.8" y2="-27" stroke="#c4a7e7" stroke-opacity="0.7" stroke-width="1.2"/>
+    <line x1="-46.8" y1="27" x2="-67.5" y2="39" stroke="#c4a7e7" stroke-opacity="0.7" stroke-width="1.2"/>
+    <!-- Vertex nodes -->
+    <circle cx="0" cy="-78" r="3" fill="#9ccfd8"/>
+    <circle cx="67.5" cy="-39" r="3" fill="#c4a7e7"/>
+    <circle cx="67.5" cy="39" r="3" fill="#bea3c7"/>
+    <circle cx="0" cy="78" r="3" fill="#9ccfd8"/>
+    <circle cx="-67.5" cy="39" r="3" fill="#c4a7e7"/>
+    <circle cx="-67.5" cy="-39" r="3" fill="#bea3c7"/>
+    <!-- Core lambda glyph (Starship signature) -->
+    <text x="0" y="16" text-anchor="middle" class="mono" font-size="46" font-weight="700" fill="#c4a7e7">λ</text>
+  </g>
+  <text x="154" y="294" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#f8f2f5">httpSnooow</text>
+  <text x="154" y="313" text-anchor="middle" class="mono" font-size="10.5" fill="#908caa">UEG · Backend &amp; Sec</text>
+
+  <!-- Vertical separator -->
+  <line x1="290" y1="94" x2="290" y2="320" stroke="#bea3c7" stroke-opacity="0.15" stroke-width="1"/>
+
+  <!-- Right panel: Live Fastfetch telemetry -->
+  <text x="316" y="108" class="mono" font-size="13.5"><tspan fill="#bea3c7" font-weight="700">gui</tspan><tspan fill="#6e6a86">@</tspan><tspan fill="#9ccfd8" font-weight="700">github</tspan><tspan fill="#6e6a86">  ·  </tspan><tspan fill="#908caa" font-size="11">rose-pine · nebula</tspan></text>
+  <line x1="316" y1="118" x2="828" y2="118" stroke="#bea3c7" stroke-opacity="0.24" stroke-width="1"/>
+
+  <text x="316" y="139" class="mono" font-size="11.5" font-weight="600" fill="#9ccfd8">role</text>
+  <text x="384" y="139" class="mono" font-size="11.5" fill="#f8f2f5">Backend Engineer · Security-Minded Builder</text>
+
+  <text x="316" y="160" class="mono" font-size="11.5" font-weight="600" fill="#9ccfd8">stack</text>
+  <text x="384" y="160" class="mono" font-size="11.5" fill="#f8f2f5">Kotlin · TypeScript · C++ · Java · Python</text>
+
+  <text x="316" y="181" class="mono" font-size="11.5" font-weight="600" fill="#9ccfd8">sec</text>
+  <text x="384" y="181" class="mono" font-size="11.5" fill="#f8f2f5">Offensive Sec (HTB / THM) · SOC · Forensics</text>
+
+  <text x="316" y="202" class="mono" font-size="11.5" font-weight="600" fill="#9ccfd8">certs</text>
+  <text x="384" y="202" class="mono" font-size="11.5" fill="#c4a7e7">Google Cyber · Neo4j · EF SET C1</text>
+
+  <text x="316" y="223" class="mono" font-size="11.5" font-weight="600" fill="#9ccfd8">uptime</text>
+  <text x="384" y="223" class="mono" font-size="11.5"><tspan fill="#f8f2f5">2y 6m on GitHub</tspan><tspan fill="#6e6a86">  ·  </tspan><tspan fill="#c4a7e7" font-weight="600">292</tspan><tspan fill="#908caa"> commits</tspan><tspan fill="#6e6a86">  ·  </tspan><tspan fill="#9ccfd8" font-weight="600">25</tspan><tspan fill="#908caa"> repos</tspan></text>
+
+  <!-- Native language distribution bar -->
+  <text x="316" y="255" class="mono" font-size="11.5" font-weight="600" fill="#9ccfd8">langs</text>
+  <g clip-path="url(#ff-bar-clip)">
+    <rect x="384.0" y="247.0" width="444.0" height="8.0" fill="#26222f"/>
+      <rect x="384.00" y="247.0" width="238.67" height="8.0" fill="#c4a7e7"/>
+      <rect x="622.67" y="247.0" width="105.78" height="8.0" fill="#9ccfd8"/>
+      <rect x="728.45" y="247.0" width="52.89" height="8.0" fill="#f6c177"/>
+      <rect x="781.34" y="247.0" width="36.44" height="8.0" fill="#eb6f92"/>
+      <rect x="817.78" y="247.0" width="10.22" height="8.0" fill="#bea3c7"/>
+  </g>
+  <circle cx="387.5" cy="272.5" r="3.2" fill="#c4a7e7"/>
+  <text x="395.0" y="276" class="mono" font-size="10.5" fill="#908caa">TS 54%</text>
+  <circle cx="457.5" cy="272.5" r="3.2" fill="#9ccfd8"/>
+  <text x="465.0" y="276" class="mono" font-size="10.5" fill="#908caa">Dart 24%</text>
+  <circle cx="529.9" cy="272.5" r="3.2" fill="#f6c177"/>
+  <text x="537.4" y="276" class="mono" font-size="10.5" fill="#908caa">Cypher 12%</text>
+  <circle cx="615.9" cy="272.5" r="3.2" fill="#eb6f92"/>
+  <text x="623.4" y="276" class="mono" font-size="10.5" fill="#908caa">Java 8%</text>
+  <circle cx="685.9" cy="272.5" r="3.2" fill="#bea3c7"/>
+  <text x="693.4" y="276" class="mono" font-size="10.5" fill="#908caa">C++ 2%</text>
+
+  <!-- Bottom row: Fastfetch palette circles + live role status -->
+  <circle cx="320" cy="311" r="4.5" fill="#eb6f92"/>
+  <circle cx="337" cy="311" r="4.5" fill="#f6c177"/>
+  <circle cx="354" cy="311" r="4.5" fill="#bea3c7"/>
+  <circle cx="371" cy="311" r="4.5" fill="#31748f"/>
+  <circle cx="388" cy="311" r="4.5" fill="#9ccfd8"/>
+  <circle cx="405" cy="311" r="4.5" fill="#c4a7e7"/>
+  <rect x="588" y="299" width="240" height="23" rx="6" ry="6" fill="#1a1720" stroke="#bea3c7" stroke-opacity="0.34" stroke-width="1"/>
+  <circle cx="602" cy="310.5" r="3.5" fill="#9ccfd8"/>
+  <text x="613" y="314.5" class="mono" font-size="11.5" font-weight="600" fill="#f6c177">Open to Backend &amp; Security</text>
+</svg>
