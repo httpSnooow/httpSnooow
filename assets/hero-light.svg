@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="270" viewBox="0 0 860 270" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Guilherme Eduardo — Backend Engineer &amp; Security-Minded Builder</title>
+  <desc id="hero-desc">Rosé Pine Dawn terminal dossier displaying Guilherme Eduardo's core stack, security focus, certifications, and role availability.</desc>
+
+  <defs>
+    <clipPath id="window-clip">
+      <rect x="1" y="1" width="858" height="268" rx="12" ry="12"/>
+    </clipPath>
+    <radialGradient id="dawn-iris" cx="88%" cy="14%" r="46%">
+      <stop offset="0%" stop-color="#907aa9" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#faf4ed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="dawn-foam" cx="10%" cy="92%" r="42%">
+      <stop offset="0%" stop-color="#56949f" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#faf4ed" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .cursor {
+      animation: blink 1.15s steps(2, start) infinite;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.14; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <!-- Window background & subtle Dawn wash -->
+  <g clip-path="url(#window-clip)">
+    <rect x="1" y="1" width="858" height="268" fill="#faf4ed"/>
+    <rect x="1" y="1" width="858" height="268" fill="url(#dawn-iris)"/>
+    <rect x="1" y="1" width="858" height="268" fill="url(#dawn-foam)"/>
+
+    <!-- Titlebar surface -->
+    <rect x="1" y="1" width="858" height="37" fill="#f2e9e1" fill-opacity="0.72"/>
+    <line x1="1" y1="38" x2="859" y2="38" stroke="#907aa9" stroke-opacity="0.22" stroke-width="1"/>
+  </g>
+
+  <!-- Outer window border -->
+  <rect x="1" y="1" width="858" height="268" rx="12" ry="12" fill="none" stroke="#907aa9" stroke-opacity="0.30" stroke-width="1"/>
+
+  <!-- macOS-style traffic lights -->
+  <circle cx="22" cy="19.5" r="5.5" fill="#ff5f56"/>
+  <circle cx="41" cy="19.5" r="5.5" fill="#ffbd2e"/>
+  <circle cx="60" cy="19.5" r="5.5" fill="#27c93f"/>
+
+  <!-- Titlebar metadata -->
+  <text x="430" y="23.5" text-anchor="middle" class="mono" font-size="11.5" fill="#6e6a86">~/httpSnooow — wezterm</text>
+  <text x="836" y="23.5" text-anchor="end" class="mono" font-size="10.5" fill="#797593">rose-pine · dawn</text>
+
+  <!-- Starship-inspired prompt -->
+  <text x="30" y="65" class="mono" font-size="12">
+    <tspan fill="#286983">┌[</tspan><tspan fill="#575279" font-weight="600">gui</tspan><tspan fill="#9893a5">@</tspan><tspan fill="#795b9e" font-weight="600">httpSnooow</tspan><tspan fill="#286983">]</tspan>
+  </text>
+  <text x="30" y="84" class="mono" font-size="12">
+    <tspan fill="#286983">└[</tspan><tspan fill="#6e6a86">~/profile</tspan><tspan fill="#286983">]</tspan><tspan fill="#907aa9" font-weight="700"> λ </tspan><tspan fill="#575279">whoami --summary</tspan><tspan class="cursor" fill="#907aa9"> ▋</tspan>
+  </text>
+
+  <!-- Section dividers -->
+  <line x1="30" y1="102" x2="830" y2="102" stroke="#907aa9" stroke-opacity="0.18" stroke-width="1"/>
+  <line x1="426" y1="118" x2="426" y2="246" stroke="#907aa9" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Left column: Identity & Palette Swatches -->
+  <text x="30" y="142" class="mono" font-size="24" font-weight="700" letter-spacing="-0.4" fill="#575279">Guilherme Eduardo</text>
+  <text x="30" y="166" class="mono" font-size="12.5" font-weight="600" fill="#795b9e">Backend Engineer · Security-Minded Builder</text>
+  <text x="30" y="193" class="mono" font-size="11.5" fill="#6e6a86">Information Systems @ UEG</text>
+  <text x="30" y="212" class="mono" font-size="11.5" fill="#6e6a86">Algorithms (C++) · Offensive Sec (HTB / THM)</text>
+
+  <!-- Fastfetch palette dots (Rosé Pine Dawn accents) -->
+  <circle cx="35" cy="238" r="4.5" fill="#b4637a"/>
+  <circle cx="52" cy="238" r="4.5" fill="#ea9d34"/>
+  <circle cx="69" cy="238" r="4.5" fill="#d7827e"/>
+  <circle cx="86" cy="238" r="4.5" fill="#286983"/>
+  <circle cx="103" cy="238" r="4.5" fill="#56949f"/>
+  <circle cx="120" cy="238" r="4.5" fill="#907aa9"/>
+
+  <!-- Right column: Fastfetch key-value dossier -->
+  <text x="452" y="138" class="mono" font-size="12" font-weight="600" fill="#286983">stack</text>
+  <text x="524" y="138" class="mono" font-size="12" fill="#575279">Kotlin · TypeScript · C++ · Java</text>
+
+  <text x="452" y="162" class="mono" font-size="12" font-weight="600" fill="#286983">infra</text>
+  <text x="524" y="162" class="mono" font-size="12" fill="#575279">PostgreSQL · Neo4j · Docker · AWS</text>
+
+  <text x="452" y="186" class="mono" font-size="12" font-weight="600" fill="#286983">sec</text>
+  <text x="524" y="186" class="mono" font-size="12" fill="#575279">Offensive Sec · SOC · Forensics</text>
+
+  <text x="452" y="210" class="mono" font-size="12" font-weight="600" fill="#286983">certs</text>
+  <text x="524" y="210" class="mono" font-size="12" fill="#795b9e">Google Cyber · Neo4j · EF SET C1</text>
+
+  <text x="452" y="238" class="mono" font-size="12" font-weight="600" fill="#286983">status</text>
+  <rect x="524" y="222" width="240" height="23" rx="6" ry="6" fill="#fffaf3" stroke="#907aa9" stroke-opacity="0.34" stroke-width="1"/>
+  <circle cx="538" cy="233.5" r="3.5" fill="#286983"/>
+  <text x="549" y="237.5" class="mono" font-size="11.5" font-weight="600" fill="#b4637a">Open to Backend &amp; Security</text>
+</svg>

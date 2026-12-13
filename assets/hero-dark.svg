@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="270" viewBox="0 0 860 270" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Guilherme Eduardo — Backend Engineer &amp; Security-Minded Builder</title>
+  <desc id="hero-desc">Rosé Pine Nebula terminal dossier displaying Guilherme Eduardo's core stack, security focus, certifications, and role availability.</desc>
+
+  <defs>
+    <clipPath id="window-clip">
+      <rect x="1" y="1" width="858" height="268" rx="12" ry="12"/>
+    </clipPath>
+    <radialGradient id="nebula-iris" cx="88%" cy="14%" r="46%">
+      <stop offset="0%" stop-color="#c4a7e7" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0c0b0f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebula-foam" cx="10%" cy="92%" r="42%">
+      <stop offset="0%" stop-color="#9ccfd8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0c0b0f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bea3c7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#bea3c7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#bea3c7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .cursor {
+      animation: blink 1.15s steps(2, start) infinite;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.12; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <!-- Window background & ambient Nebula glow -->
+  <g clip-path="url(#window-clip)">
+    <rect x="1" y="1" width="858" height="268" fill="#0c0b0f"/>
+    <rect x="1" y="1" width="858" height="268" fill="url(#nebula-iris)"/>
+    <rect x="1" y="1" width="858" height="268" fill="url(#nebula-foam)"/>
+
+    <!-- Titlebar surface -->
+    <rect x="1" y="1" width="858" height="37" fill="#1a1720" fill-opacity="0.45"/>
+    <line x1="1" y1="2" x2="859" y2="2" stroke="url(#top-sheen)" stroke-width="1"/>
+    <line x1="1" y1="38" x2="859" y2="38" stroke="#bea3c7" stroke-opacity="0.14" stroke-width="1"/>
+  </g>
+
+  <!-- Outer window border -->
+  <rect x="1" y="1" width="858" height="268" rx="12" ry="12" fill="none" stroke="#bea3c7" stroke-opacity="0.24" stroke-width="1"/>
+
+  <!-- macOS-style traffic lights (matching VS Code custom.css) -->
+  <circle cx="22" cy="19.5" r="5.5" fill="#ff5f56"/>
+  <circle cx="41" cy="19.5" r="5.5" fill="#ffbd2e"/>
+  <circle cx="60" cy="19.5" r="5.5" fill="#27c93f"/>
+
+  <!-- Titlebar metadata -->
+  <text x="430" y="23.5" text-anchor="middle" class="mono" font-size="11.5" fill="#908caa">~/httpSnooow — wezterm</text>
+  <text x="836" y="23.5" text-anchor="end" class="mono" font-size="10.5" fill="#6e6a86">rose-pine · nebula</text>
+
+  <!-- Starship-inspired prompt -->
+  <text x="30" y="65" class="mono" font-size="12">
+    <tspan fill="#9ccfd8">┌[</tspan><tspan fill="#f8f2f5" font-weight="600">gui</tspan><tspan fill="#6e6a86">@</tspan><tspan fill="#bea3c7" font-weight="600">httpSnooow</tspan><tspan fill="#9ccfd8">]</tspan>
+  </text>
+  <text x="30" y="84" class="mono" font-size="12">
+    <tspan fill="#9ccfd8">└[</tspan><tspan fill="#908caa">~/profile</tspan><tspan fill="#9ccfd8">]</tspan><tspan fill="#c4a7e7" font-weight="700"> λ </tspan><tspan fill="#f8f2f5">whoami --summary</tspan><tspan class="cursor" fill="#bea3c7"> ▋</tspan>
+  </text>
+
+  <!-- Section dividers -->
+  <line x1="30" y1="102" x2="830" y2="102" stroke="#bea3c7" stroke-opacity="0.12" stroke-width="1"/>
+  <line x1="426" y1="118" x2="426" y2="246" stroke="#bea3c7" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- Left column: Identity & Palette Swatches -->
+  <text x="30" y="142" class="mono" font-size="24" font-weight="700" letter-spacing="-0.4" fill="#f8f2f5">Guilherme Eduardo</text>
+  <text x="30" y="166" class="mono" font-size="12.5" font-weight="500" fill="#bea3c7">Backend Engineer · Security-Minded Builder</text>
+  <text x="30" y="193" class="mono" font-size="11.5" fill="#908caa">Information Systems @ UEG</text>
+  <text x="30" y="212" class="mono" font-size="11.5" fill="#908caa">Algorithms (C++) · Offensive Sec (HTB / THM)</text>
+
+  <!-- Fastfetch palette dots (palette.yaml accents) -->
+  <circle cx="35" cy="238" r="4.5" fill="#eb6f92"/>
+  <circle cx="52" cy="238" r="4.5" fill="#f6c177"/>
+  <circle cx="69" cy="238" r="4.5" fill="#bea3c7"/>
+  <circle cx="86" cy="238" r="4.5" fill="#31748f"/>
+  <circle cx="103" cy="238" r="4.5" fill="#9ccfd8"/>
+  <circle cx="120" cy="238" r="4.5" fill="#c4a7e7"/>
+
+  <!-- Right column: Fastfetch key-value dossier -->
+  <text x="452" y="138" class="mono" font-size="12" font-weight="600" fill="#9ccfd8">stack</text>
+  <text x="524" y="138" class="mono" font-size="12" fill="#f8f2f5">Kotlin · TypeScript · C++ · Java</text>
+
+  <text x="452" y="162" class="mono" font-size="12" font-weight="600" fill="#9ccfd8">infra</text>
+  <text x="524" y="162" class="mono" font-size="12" fill="#f8f2f5">PostgreSQL · Neo4j · Docker · AWS</text>
+
+  <text x="452" y="186" class="mono" font-size="12" font-weight="600" fill="#9ccfd8">sec</text>
+  <text x="524" y="186" class="mono" font-size="12" fill="#f8f2f5">Offensive Sec · SOC · Forensics</text>
+
+  <text x="452" y="210" class="mono" font-size="12" font-weight="600" fill="#9ccfd8">certs</text>
+  <text x="524" y="210" class="mono" font-size="12" fill="#c4a7e7">Google Cyber · Neo4j · EF SET C1</text>
+
+  <text x="452" y="238" class="mono" font-size="12" font-weight="600" fill="#9ccfd8">status</text>
+  <rect x="524" y="222" width="240" height="23" rx="6" ry="6" fill="#1a1720" stroke="#bea3c7" stroke-opacity="0.32" stroke-width="1"/>
+  <circle cx="538" cy="233.5" r="3.5" fill="#9ccfd8"/>
+  <text x="549" y="237.5" class="mono" font-size="11.5" font-weight="500" fill="#f6c177">Open to Backend &amp; Security</text>
+</svg>

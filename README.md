@@ -1,145 +1,111 @@
 <!-- ═══════════════════════════════════════════════════════════════════
-     Header Banner — Tokyo Night palette
+     Hero — Terminal Dossier (Rosé Pine × Nebula / Dawn)
      ═══════════════════════════════════════════════════════════════════ -->
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a1b27&height=210&section=header&text=Guilherme%20Eduardo&fontSize=44&fontColor=a9b1d6&animation=fadeIn&fontAlignY=38&desc=Backend%20Engineer%20%E2%80%A2%20Security-Minded%20Builder&descSize=17&descAlignY=58&descColor=565f89)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero-dark.svg" alt="Guilherme Eduardo — Backend Engineer &amp; Security-Minded Builder" width="860" />
+  </picture>
+</p>
 
 <!-- ═══════════════════════════════════════════════════════════════════
-     Tagline dinâmica
+     About & Verified Credentials
      ═══════════════════════════════════════════════════════════════════ -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=540&lines=Backend+Engineer+%7C+Security+Enthusiast;Kotlin+%2F+TypeScript+%2F+C%2B%2B;Building+secure%2C+scalable+systems;Open+to+Backend+%26+Security+roles" alt="Typing SVG" />
-</p>
+Information Systems student at **UEG** — building backend systems in **Kotlin** and **TypeScript**, applying offensive security as a technical edge.  
+Sharpening algorithms daily on **LeetCode / Codeforces** (`C++`) and actively hacking on **Hack The Box** &amp; **TryHackMe**.
 
----
-
-## About
-
-Information Systems student at UEG — building backend systems in **Kotlin** and **TypeScript**,
-applying offensive security as a technical edge.  
-Sharpening algorithms daily on LeetCode/Codeforces (C++) and actively hacking on HTB & TryHackMe.
-
-<div align="left">
+<p align="left">
   <a href="https://www.credly.com/badges/a1291134-149f-4dac-85de-cc1f1340d107/linked_in_profile" target="_blank">
-    <img src="https://img.shields.io/badge/Google-Cybersecurity_Professional-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Cybersecurity Professional" />
-  </a>
-  <a href="https://cert.efset.org/pt/V2kzaU" target="_blank">
-    <img src="https://img.shields.io/badge/EF_SET-C1_Advanced_English-0054a6?style=for-the-badge&logo=ef&logoColor=white" alt="EF SET C1 Advanced English" />
+    <img src="https://img.shields.io/badge/Google-Cybersecurity_Professional-1a1720?style=flat-square&logo=google&logoColor=0c0b0f&labelColor=f6c177" alt="Google Cybersecurity Professional" />
   </a>
   <a href="https://graphacademy.neo4j.com/c/76ed26aa-1790-49dd-8a48-9c29e2690290/" target="_blank">
-    <img src="https://img.shields.io/badge/Neo4j-Certified_Professional-018BFF?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j Certified Professional" />
+    <img src="https://img.shields.io/badge/Neo4j-Certified_Professional-1a1720?style=flat-square&logo=neo4j&logoColor=0c0b0f&labelColor=9ccfd8" alt="Neo4j Certified Professional" />
   </a>
-</div>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="left">
-
-**Languages**
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Frameworks & Libraries**
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-
-**Databases & Infrastructure**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-018BFF?style=for-the-badge&logo=neo4j&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://raw.githubusercontent.com/httpSnooow/httpSnooow/main/assets/badges/aws-badge.svg)
-![Azure](https://raw.githubusercontent.com/httpSnooow/httpSnooow/main/assets/badges/azure-badge.svg)
-
-**Security**
-
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Suricata](https://img.shields.io/badge/Suricata-EF3B2D?style=for-the-badge&logo=target&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Azure DevOps](https://raw.githubusercontent.com/httpSnooow/httpSnooow/main/assets/badges/azuredevops-badge.svg)
-
-</div>
-
----
-
-## 📌 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/httpSnooow/java-framework-orm">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=httpSnooow&repo=java-framework-orm&theme=tokyonight&hide_border=true" alt="Custom ORM Framework" />
-  </a>
-  <a href="https://github.com/httpSnooow/chess-multiplayer-api">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=httpSnooow&repo=chess-multiplayer-api&theme=tokyonight&hide_border=true" alt="Chess Multiplayer API" />
+  <a href="https://cert.efset.org/pt/V2kzaU" target="_blank">
+    <img src="https://img.shields.io/badge/EF_SET-C1_Advanced_English-1a1720?style=flat-square&labelColor=c4a7e7" alt="EF SET C1 Advanced English" />
   </a>
 </p>
 
 ---
 
-### 🔐 Google Cybersecurity Professional — Portfolio
+## Selected Work
 
-Hands-on labs from the **[Google Cybersecurity Professional](https://www.credly.com/badges/a1291134-149f-4dac-85de-cc1f1340d107/linked_in_profile)** certification, covering the full SOC analyst workflow — from Linux hardening to network forensics, vulnerability assessment, and Python automation.
+| Project | Stack | Engineering Focus |
+|:---|:---|:---|
+| [**java-framework-orm**](https://github.com/httpSnooow/java-framework-orm) | `Java` · `PostgreSQL` · `JDBC` | Custom ORM inspired by Larman's *Applying UML and Patterns*, implementing **Unit of Work**, **State**, **Template Method**, **Facade**, and **Factory** patterns from scratch. |
+| [**chess-multiplayer-api**](https://github.com/httpSnooow/chess-multiplayer-api) | `Kotlin` · `Spring Boot` · `WebSocket` | Real-time multiplayer chess backend for low-latency bidirectional play — event-driven **FEN state machine**, async clock service, and server-side move validation. |
 
-| Repository | Focus area |
+<details>
+<summary><strong>Google Cybersecurity Professional — Portfolio (7 labs)</strong> · SOC workflow, forensics, hardening &amp; Python automation</summary>
+<br />
+
+Hands-on labs from the [**Google Cybersecurity Professional**](https://www.credly.com/badges/a1291134-149f-4dac-85de-cc1f1340d107/linked_in_profile) certification, covering the full SOC analyst workflow — from Linux hardening to network forensics, vulnerability assessment, and Python automation.
+
+| Repository | Focus Area |
 |:---|:---|
-| [**python-automation**](https://github.com/httpSnooow/google-cybersecurity-python-automation) | File parsing, log analysis & access control automation in Python |
-| [**incident-handler-journal**](https://github.com/httpSnooow/google-cybersecurity-incident-handler-journal) | Incident documentation, timelines & response playbooks |
-| [**network-incident**](https://github.com/httpSnooow/google-cybersecurity-network-incident) | Network traffic analysis & incident investigation |
-| [**audit-task**](https://github.com/httpSnooow/google-cybersecurity-audit-task) | Security audit, risk assessment & compliance controls |
-| [**vulnerability-assessment**](https://github.com/httpSnooow/google-cybersecurity-vulnerability-assessment) | Vulnerability scanning, CVSS scoring & remediation report |
-| [**linux-permissions**](https://github.com/httpSnooow/google-cybersecurity-linux-permissions) | Linux file permissions hardening & privilege management |
-| [**sql-filters**](https://github.com/httpSnooow/google-cybersecurity-sql-filters) | SQL queries for security investigations & log filtering |
+| [**python-automation**](https://github.com/httpSnooow/google-cybersecurity-python-automation) | File parsing, log analysis &amp; access control automation in Python |
+| [**incident-handler-journal**](https://github.com/httpSnooow/google-cybersecurity-incident-handler-journal) | Incident documentation, timelines &amp; response playbooks |
+| [**network-incident**](https://github.com/httpSnooow/google-cybersecurity-network-incident) | Network traffic analysis &amp; incident investigation |
+| [**audit-task**](https://github.com/httpSnooow/google-cybersecurity-audit-task) | Security audit, risk assessment &amp; compliance controls |
+| [**vulnerability-assessment**](https://github.com/httpSnooow/google-cybersecurity-vulnerability-assessment) | Vulnerability scanning, CVSS scoring &amp; remediation report |
+| [**linux-permissions**](https://github.com/httpSnooow/google-cybersecurity-linux-permissions) | Linux file permissions hardening &amp; privilege management |
+| [**sql-filters**](https://github.com/httpSnooow/google-cybersecurity-sql-filters) | SQL queries for security investigations &amp; log filtering |
 
+</details>
 
 ---
 
-## 📊 GitHub Stats
+## Stack
+
+| Domain | Technologies |
+|:---|:---|
+| **Languages** | ![Kotlin](https://img.shields.io/badge/Kotlin-1a1720?style=flat-square&logo=kotlin&logoColor=c4a7e7) ![TypeScript](https://img.shields.io/badge/TypeScript-1a1720?style=flat-square&logo=typescript&logoColor=9ccfd8) ![C++](https://img.shields.io/badge/C%2B%2B-1a1720?style=flat-square&logo=cplusplus&logoColor=9ccfd8) ![Java](https://img.shields.io/badge/Java-1a1720?style=flat-square&logo=openjdk&logoColor=f6c177) ![Python](https://img.shields.io/badge/Python-1a1720?style=flat-square&logo=python&logoColor=f6c177) |
+| **Frameworks** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-1a1720?style=flat-square&logo=springboot&logoColor=9ccfd8) ![NestJS](https://img.shields.io/badge/NestJS-1a1720?style=flat-square&logo=nestjs&logoColor=eb6f92) ![React](https://img.shields.io/badge/React-1a1720?style=flat-square&logo=react&logoColor=9ccfd8) |
+| **Data &amp; Cloud** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a1720?style=flat-square&logo=postgresql&logoColor=9ccfd8) ![Neo4j](https://img.shields.io/badge/Neo4j-1a1720?style=flat-square&logo=neo4j&logoColor=9ccfd8) ![Docker](https://img.shields.io/badge/Docker-1a1720?style=flat-square&logo=docker&logoColor=9ccfd8) ![AWS](./assets/badges/aws-nebula.svg) ![Azure](./assets/badges/azure-nebula.svg) |
+| **Security** | ![Kali Linux](https://img.shields.io/badge/Kali_Linux-1a1720?style=flat-square&logo=kalilinux&logoColor=c4a7e7) ![Wireshark](https://img.shields.io/badge/Wireshark-1a1720?style=flat-square&logo=wireshark&logoColor=9ccfd8) ![Suricata](https://img.shields.io/badge/Suricata-1a1720?style=flat-square&logo=target&logoColor=eb6f92) ![Splunk](https://img.shields.io/badge/Splunk-1a1720?style=flat-square&logo=splunk&logoColor=bea3c7) |
+| **Tooling** | ![Git](https://img.shields.io/badge/Git-1a1720?style=flat-square&logo=git&logoColor=eb6f92) ![Linux](https://img.shields.io/badge/Linux-1a1720?style=flat-square&logo=linux&logoColor=f6c177) ![Azure DevOps](./assets/badges/azuredevops-nebula.svg) |
+
+---
+
+## Activity
+
+<!-- Contribution snake — generated via .github/workflows/snake.yml (Rosé Pine × Nebula / Dawn) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/httpSnooow/httpSnooow/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/httpSnooow/httpSnooow/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/httpSnooow/httpSnooow/output/github-contribution-grid-snake-dark.svg" alt="Contribution grid snake animation" />
+  </picture>
+</p>
+
+<details>
+<summary><strong>Telemetry &amp; GitHub Stats</strong></summary>
+<br />
 
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=httpSnooow&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_title=true" height="160" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=httpSnooow&show_icons=true&count_private=true&hide_title=true&bg_color=0c0b0f&border_color=26222f&title_color=bea3c7&icon_color=9ccfd8&text_color=f8f2f5" height="160" alt="GitHub Stats" />
   &nbsp;&nbsp;
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=httpSnooow&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="160" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=httpSnooow&layout=compact&langs_count=6&bg_color=0c0b0f&border_color=26222f&title_color=bea3c7&text_color=f8f2f5" height="160" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=httpSnooow&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=httpSnooow&background=0c0b0f&border=26222f&stroke=26222f&ring=bea3c7&fire=eb6f92&currStreakNum=f8f2f5&sideNums=f8f2f5&currStreakLabel=c4a7e7&sideLabels=908caa&dates=6e6a86" alt="GitHub Streak" />
 </p>
+
+</details>
 
 ---
 
-## 📬 Let's Connect
-
 <p align="center">
-  <b>Open to Backend &amp; Security roles — let's build something that lasts.</b>
+  <sub><b>Open to Backend &amp; Security roles — let's build something that lasts.</b></sub>
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/gedo" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-in%2Fgedo-1a1720?style=flat-square&labelColor=9ccfd8" alt="LinkedIn" />
   </a>
   <a href="mailto:gededeus@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Email-gededeus@gmail.com-1a1720?style=flat-square&logo=gmail&logoColor=0c0b0f&labelColor=c4a7e7" alt="Email" />
   </a>
 </p>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-     Snake animation — gerada via GitHub Action (.github/workflows/snake.yml)
-     ═══════════════════════════════════════════════════════════════════ -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/httpSnooow/httpSnooow/output/github-contribution-grid-snake-dark.svg" alt="Snake animation — contribution grid" />
-</p>
-
-<!-- Footer Banner -->
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:1a1b27,100:0d1117&height=120&section=footer)
