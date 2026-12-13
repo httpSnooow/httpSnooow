@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="848" height="42" viewBox="0 0 848 42" role="img" aria-labelledby="t-lab-audit-task-light">
+  <title id="t-lab-audit-task-light">audit-task</title>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <!-- Row container -->
+  <rect x="1" y="1" width="846" height="40" rx="7" ry="7" fill="#faf4ed" stroke="#907aa9" stroke-opacity="0.24" stroke-width="1"/>
+  <rect x="1" y="8" width="3" height="26" rx="1.5" fill="#b4637a" fill-opacity="0.85"/>
+
+  <!-- Repo slug -->
+  <circle cx="19" cy="21" r="3" fill="#b4637a"/>
+  <text x="31" y="25" class="mono" font-size="12" font-weight="600" fill="#575279">audit-task</text>
+
+  <!-- Separator -->
+  <line x1="226" y1="11" x2="226" y2="31" stroke="#907aa9" stroke-opacity="0.20" stroke-width="1"/>
+
+  <!-- Description with highlighted keywords -->
+  <text x="242" y="25" class="sans" font-size="12"><tspan fill="#b4637a" font-weight="600">Security audit</tspan><tspan fill="#6e6a86">, </tspan><tspan fill="#b87314" font-weight="600">risk assessment</tspan><tspan fill="#6e6a86"> &amp; </tspan><tspan fill="#286983" font-weight="600">compliance controls</tspan></text>
+
+  <!-- Domain pill -->
+  <rect x="771.2" y="10.5" width="62.8" height="21" rx="5" ry="5" fill="#f2e9e1" stroke="#907aa9" stroke-opacity="0.24" stroke-width="1"/>
+  <text x="802.6" y="24.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#b4637a">Audit ↗</text>
+</svg>

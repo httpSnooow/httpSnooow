@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="848" height="42" viewBox="0 0 848 42" role="img" aria-labelledby="t-lab-incident-handler-journal-light">
+  <title id="t-lab-incident-handler-journal-light">incident-handler-journal</title>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <!-- Row container -->
+  <rect x="1" y="1" width="846" height="40" rx="7" ry="7" fill="#faf4ed" stroke="#907aa9" stroke-opacity="0.24" stroke-width="1"/>
+  <rect x="1" y="8" width="3" height="26" rx="1.5" fill="#795b9e" fill-opacity="0.85"/>
+
+  <!-- Repo slug -->
+  <circle cx="19" cy="21" r="3" fill="#795b9e"/>
+  <text x="31" y="25" class="mono" font-size="12" font-weight="600" fill="#575279">incident-handler-journal</text>
+
+  <!-- Separator -->
+  <line x1="226" y1="11" x2="226" y2="31" stroke="#907aa9" stroke-opacity="0.20" stroke-width="1"/>
+
+  <!-- Description with highlighted keywords -->
+  <text x="242" y="25" class="sans" font-size="12"><tspan fill="#6e6a86">Incident documentation, </tspan><tspan fill="#795b9e" font-weight="600">timelines</tspan><tspan fill="#6e6a86"> &amp; </tspan><tspan fill="#b4637a" font-weight="600">response playbooks</tspan></text>
+
+  <!-- Domain pill -->
+  <rect x="784.0" y="10.5" width="50.0" height="21" rx="5" ry="5" fill="#f2e9e1" stroke="#907aa9" stroke-opacity="0.24" stroke-width="1"/>
+  <text x="809.0" y="24.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#795b9e">SOC ↗</text>
+</svg>

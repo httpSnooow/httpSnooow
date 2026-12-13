@@ -33,28 +33,31 @@ Sharpening algorithms daily on **LeetCode / Codeforces** (`C++`), applying offen
 
 ## Selected Work
 
-| Project | Stack | Architecture &amp; System Design Focus |
-|:---|:---|:---|
-| [**chess-multiplayer-api**](https://github.com/httpSnooow/chess-multiplayer-api) | `Kotlin` · `Spring Boot` · `WebSocket` | Real-time multiplayer chess backend for low-latency bidirectional play — event-driven **FEN state machine**, async clock service, and server-side move validation. |
-| [**bird-tracker-monorepo**](https://github.com/httpSnooow/bird-tracker-monorepo) | `TypeScript` · `NestJS` · `Turborepo` | Full-stack monorepo applying **Hexagonal Architecture (Ports &amp; Adapters)**, tactical **DDD**, global exception contracts, and `pnpm` workspace orchestration with strict domain isolation. |
-| [**java-framework-orm**](https://github.com/httpSnooow/java-framework-orm) | `Java` · `PostgreSQL` · `JDBC` | Custom ORM inspired by Larman's *Applying UML and Patterns*, implementing **Unit of Work**, **State**, **Template Method**, **Facade**, and **Factory** patterns from scratch over JDBC. |
-| [**java-multithread-chat-socket**](https://github.com/httpSnooow/java-multithread-chat-socket) | `Java` · `TCP Sockets` · `Concurrency` | Multi-threaded client-server TCP chat architecture using `ExecutorService` thread pools and synchronized state management to prevent race conditions under concurrent load. |
+<p align="center">
+  <a href="https://github.com/httpSnooow/chess-multiplayer-api"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/projects/chess-multiplayer-api-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="../assets/projects/chess-multiplayer-api-light.svg" /><img src="../assets/projects/chess-multiplayer-api-dark.svg" alt="chess-multiplayer-api — Kotlin, Spring Boot, WebSocket" width="48.8%" /></picture></a>&nbsp;
+  <a href="https://github.com/httpSnooow/bird-tracker-monorepo"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/projects/bird-tracker-monorepo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="../assets/projects/bird-tracker-monorepo-light.svg" /><img src="../assets/projects/bird-tracker-monorepo-dark.svg" alt="bird-tracker-monorepo — TypeScript, NestJS, Turborepo" width="48.8%" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/httpSnooow/java-framework-orm"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/projects/java-framework-orm-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="../assets/projects/java-framework-orm-light.svg" /><img src="../assets/projects/java-framework-orm-dark.svg" alt="java-framework-orm — Java, PostgreSQL, JDBC" width="48.8%" /></picture></a>&nbsp;
+  <a href="https://github.com/httpSnooow/java-multithread-chat-socket"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/projects/java-multithread-chat-socket-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="../assets/projects/java-multithread-chat-socket-light.svg" /><img src="../assets/projects/java-multithread-chat-socket-dark.svg" alt="java-multithread-chat-socket — Java, TCP Sockets, Concurrency" width="48.8%" /></picture></a>
+</p>
 
 <details>
 <summary><strong>Security-by-Design — Google Cybersecurity Portfolio (7 labs)</strong> · forensics, Linux hardening, auditing &amp; Python automation</summary>
 <br />
 
-Hands-on labs from the [**Google Cybersecurity Professional**](https://www.credly.com/badges/a1291134-149f-4dac-85de-cc1f1340d107/linked_in_profile) certification, covering Linux hardening, network forensics, vulnerability assessment, risk auditing, and Python automation.
+<sub>Hands-on labs from the <b>Google Cybersecurity Professional</b> certification — Linux hardening, network forensics, vulnerability assessment, risk auditing, and Python automation.</sub>
 
-| Repository | Focus Area |
-|:---|:---|
-| [**python-automation**](https://github.com/httpSnooow/google-cybersecurity-python-automation) | File parsing, log analysis &amp; access control automation in Python |
-| [**incident-handler-journal**](https://github.com/httpSnooow/google-cybersecurity-incident-handler-journal) | Incident documentation, timelines &amp; response playbooks |
-| [**network-incident**](https://github.com/httpSnooow/google-cybersecurity-network-incident) | Network traffic analysis &amp; incident investigation |
-| [**audit-task**](https://github.com/httpSnooow/google-cybersecurity-audit-task) | Security audit, risk assessment &amp; compliance controls |
-| [**vulnerability-assessment**](https://github.com/httpSnooow/google-cybersecurity-vulnerability-assessment) | Vulnerability scanning, CVSS scoring &amp; remediation report |
-| [**linux-permissions**](https://github.com/httpSnooow/google-cybersecurity-linux-permissions) | Linux file permissions hardening &amp; privilege management |
-| [**sql-filters**](https://github.com/httpSnooow/google-cybersecurity-sql-filters) | SQL queries for security investigations &amp; log filtering |
+<p>
+  <a href="https://github.com/httpSnooow/google-cybersecurity-python-automation"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/labs/python-automation-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="../assets/labs/python-automation-light.svg" /><img src="../assets/labs/python-automation-dark.svg" alt="python-automation — File parsing, log analysis &amp; access control automation in Python" width="100%" /></picture></a><br />
+  <a href="https://github.com/httpSnooow/google-cybersecurity-incident-handler-journal"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/labs/incident-handler-journal-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="../assets/labs/incident-handler-journal-light.svg" /><img src="../assets/labs/incident-handler-journal-dark.svg" alt="incident-handler-journal — Incident documentation, timelines &amp; response playbooks" width="100%" /></picture></a><br />
+  <a href="https://github.com/httpSnooow/google-cybersecurity-network-incident"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/labs/network-incident-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="../assets/labs/network-incident-light.svg" /><img src="../assets/labs/network-incident-dark.svg" alt="network-incident — Network traffic analysis &amp; incident investigation" width="100%" /></picture></a><br />
+  <a href="https://github.com/httpSnooow/google-cybersecurity-audit-task"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/labs/audit-task-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="../assets/labs/audit-task-light.svg" /><img src="../assets/labs/audit-task-dark.svg" alt="audit-task — Security audit, risk assessment &amp; compliance controls" width="100%" /></picture></a><br />
+  <a href="https://github.com/httpSnooow/google-cybersecurity-vulnerability-assessment"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/labs/vulnerability-assessment-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="../assets/labs/vulnerability-assessment-light.svg" /><img src="../assets/labs/vulnerability-assessment-dark.svg" alt="vulnerability-assessment — Vulnerability scanning, CVSS scoring &amp; remediation report" width="100%" /></picture></a><br />
+  <a href="https://github.com/httpSnooow/google-cybersecurity-linux-permissions"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/labs/linux-permissions-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="../assets/labs/linux-permissions-light.svg" /><img src="../assets/labs/linux-permissions-dark.svg" alt="linux-permissions — Linux hardening, file permissions &amp; privilege management" width="100%" /></picture></a><br />
+  <a href="https://github.com/httpSnooow/google-cybersecurity-sql-filters"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/labs/sql-filters-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="../assets/labs/sql-filters-light.svg" /><img src="../assets/labs/sql-filters-dark.svg" alt="sql-filters — SQL queries for security investigations &amp; log filtering" width="100%" /></picture></a>
+</p>
 
 </details>
 
