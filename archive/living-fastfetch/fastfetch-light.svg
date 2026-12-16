@@ -114,22 +114,22 @@
   <text x="316" y="255" class="mono" font-size="11.5" font-weight="600" fill="#286983">langs</text>
   <g clip-path="url(#ff-bar-clip)">
     <rect x="384.0" y="247.0" width="444.0" height="8.0" fill="#f2e9e1"/>
-      <rect x="384.00" y="247.0" width="242.42" height="8.0" fill="#907aa9"/>
-      <rect x="626.42" y="247.0" width="75.04" height="8.0" fill="#286983"/>
-      <rect x="701.46" y="247.0" width="45.73" height="8.0" fill="#ea9d34"/>
-      <rect x="747.19" y="247.0" width="41.29" height="8.0" fill="#b4637a"/>
-      <rect x="788.48" y="247.0" width="39.52" height="8.0" fill="#56949f"/>
+      <rect x="384.00" y="247.0" width="253.97" height="8.0" fill="#907aa9"/>
+      <rect x="637.97" y="247.0" width="67.04" height="8.0" fill="#286983"/>
+      <rect x="705.01" y="247.0" width="49.28" height="8.0" fill="#ea9d34"/>
+      <rect x="754.29" y="247.0" width="36.85" height="8.0" fill="#b4637a"/>
+      <rect x="791.14" y="247.0" width="36.86" height="8.0" fill="#56949f"/>
   </g>
   <circle cx="387.5" cy="272.5" r="3.2" fill="#907aa9"/>
-  <text x="395.0" y="276" class="mono" font-size="10.5" fill="#6e6a86">TS 55%</text>
+  <text x="395.0" y="276" class="mono" font-size="10.5" fill="#6e6a86">TS 57%</text>
   <circle cx="457.5" cy="272.5" r="3.2" fill="#286983"/>
-  <text x="465.0" y="276" class="mono" font-size="10.5" fill="#6e6a86">Dart 17%</text>
+  <text x="465.0" y="276" class="mono" font-size="10.5" fill="#6e6a86">Dart 15%</text>
   <circle cx="529.9" cy="272.5" r="3.2" fill="#ea9d34"/>
-  <text x="537.4" y="276" class="mono" font-size="10.5" fill="#6e6a86">Python 10%</text>
+  <text x="537.4" y="276" class="mono" font-size="10.5" fill="#6e6a86">Python 11%</text>
   <circle cx="615.9" cy="272.5" r="3.2" fill="#b4637a"/>
-  <text x="623.4" y="276" class="mono" font-size="10.5" fill="#6e6a86">C++ 9%</text>
+  <text x="623.4" y="276" class="mono" font-size="10.5" fill="#6e6a86">C++ 8%</text>
   <circle cx="685.9" cy="272.5" r="3.2" fill="#56949f"/>
-  <text x="693.4" y="276" class="mono" font-size="10.5" fill="#6e6a86">Lua 9%</text>
+  <text x="693.4" y="276" class="mono" font-size="10.5" fill="#6e6a86">Lua 8%</text>
 
   <!-- Bottom row: Fastfetch palette circles + live role status -->
   <circle cx="320" cy="311" r="4.5" fill="#b4637a"/>
