@@ -56,7 +56,7 @@
 
   <!-- Titlebar metadata -->
   <text x="430" y="23.5" text-anchor="middle" class="mono" font-size="11.5" fill="#908caa">fastfetch --profile httpSnooow</text>
-  <text x="836" y="23.5" text-anchor="end" class="mono" font-size="10.5" fill="#908caa">synced 2026-12-23</text>
+  <text x="836" y="23.5" text-anchor="end" class="mono" font-size="10.5" fill="#908caa">synced 2026-12-24</text>
 
   <!-- Compact Starship prompt -->
   <text x="28" y="64" class="mono" font-size="11.5"><tspan fill="#9ccfd8">┌[</tspan><tspan fill="#f8f2f5" font-weight="600">gui</tspan><tspan fill="#6e6a86">@</tspan><tspan fill="#bea3c7" font-weight="600">httpSnooow</tspan><tspan fill="#9ccfd8">]</tspan><tspan fill="#c4a7e7" font-weight="700"> λ </tspan><tspan fill="#f8f2f5">fastfetch --live</tspan><tspan class="cursor" fill="#bea3c7"> ▋</tspan></text>
