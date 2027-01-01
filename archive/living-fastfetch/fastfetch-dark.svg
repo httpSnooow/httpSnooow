@@ -56,7 +56,7 @@
 
   <!-- Titlebar metadata -->
   <text x="430" y="23.5" text-anchor="middle" class="mono" font-size="11.5" fill="#908caa">fastfetch --profile httpSnooow</text>
-  <text x="836" y="23.5" text-anchor="end" class="mono" font-size="10.5" fill="#908caa">synced 2026-12-31</text>
+  <text x="836" y="23.5" text-anchor="end" class="mono" font-size="10.5" fill="#908caa">synced 2027-01-01</text>
 
   <!-- Compact Starship prompt -->
   <text x="28" y="64" class="mono" font-size="11.5"><tspan fill="#9ccfd8">┌[</tspan><tspan fill="#f8f2f5" font-weight="600">gui</tspan><tspan fill="#6e6a86">@</tspan><tspan fill="#bea3c7" font-weight="600">httpSnooow</tspan><tspan fill="#9ccfd8">]</tspan><tspan fill="#c4a7e7" font-weight="700"> λ </tspan><tspan fill="#f8f2f5">fastfetch --live</tspan><tspan class="cursor" fill="#bea3c7"> ▋</tspan></text>
@@ -108,22 +108,22 @@
   <text x="384" y="202" class="mono" font-size="11.5" fill="#c4a7e7">Neo4j · Google Cyber · EF SET C1</text>
 
   <text x="316" y="223" class="mono" font-size="11.5" font-weight="600" fill="#9ccfd8">uptime</text>
-  <text x="384" y="223" class="mono" font-size="11.5"><tspan fill="#f8f2f5">2y 6m on GitHub</tspan><tspan fill="#6e6a86">  ·  </tspan><tspan fill="#c4a7e7" font-weight="600">417</tspan><tspan fill="#908caa"> commits</tspan><tspan fill="#6e6a86">  ·  </tspan><tspan fill="#9ccfd8" font-weight="600">28</tspan><tspan fill="#908caa"> repos</tspan></text>
+  <text x="384" y="223" class="mono" font-size="11.5"><tspan fill="#f8f2f5">2y 6m on GitHub</tspan><tspan fill="#6e6a86">  ·  </tspan><tspan fill="#c4a7e7" font-weight="600">428</tspan><tspan fill="#908caa"> commits</tspan><tspan fill="#6e6a86">  ·  </tspan><tspan fill="#9ccfd8" font-weight="600">28</tspan><tspan fill="#908caa"> repos</tspan></text>
 
   <!-- Native language distribution bar -->
   <text x="316" y="255" class="mono" font-size="11.5" font-weight="600" fill="#9ccfd8">langs</text>
   <g clip-path="url(#ff-bar-clip)">
     <rect x="384.0" y="247.0" width="444.0" height="8.0" fill="#26222f"/>
-      <rect x="384.00" y="247.0" width="254.67" height="8.0" fill="#c4a7e7"/>
-      <rect x="638.67" y="247.0" width="95.11" height="8.0" fill="#9ccfd8"/>
-      <rect x="733.78" y="247.0" width="60.89" height="8.0" fill="#f6c177"/>
-      <rect x="794.67" y="247.0" width="18.67" height="8.0" fill="#eb6f92"/>
-      <rect x="813.34" y="247.0" width="14.66" height="8.0" fill="#bea3c7"/>
+      <rect x="384.00" y="247.0" width="251.50" height="8.0" fill="#c4a7e7"/>
+      <rect x="635.50" y="247.0" width="98.47" height="8.0" fill="#9ccfd8"/>
+      <rect x="733.97" y="247.0" width="60.32" height="8.0" fill="#f6c177"/>
+      <rect x="794.29" y="247.0" width="18.63" height="8.0" fill="#eb6f92"/>
+      <rect x="812.92" y="247.0" width="15.08" height="8.0" fill="#bea3c7"/>
   </g>
   <circle cx="387.5" cy="272.5" r="3.2" fill="#c4a7e7"/>
   <text x="395.0" y="276" class="mono" font-size="10.5" fill="#908caa">C# 57%</text>
   <circle cx="457.5" cy="272.5" r="3.2" fill="#9ccfd8"/>
-  <text x="465.0" y="276" class="mono" font-size="10.5" fill="#908caa">Python 21%</text>
+  <text x="465.0" y="276" class="mono" font-size="10.5" fill="#908caa">Python 22%</text>
   <circle cx="543.5" cy="272.5" r="3.2" fill="#f6c177"/>
   <text x="551.0" y="276" class="mono" font-size="10.5" fill="#908caa">TS 14%</text>
   <circle cx="613.5" cy="272.5" r="3.2" fill="#eb6f92"/>
